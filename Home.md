@@ -1,1 +1,1 @@
-Welcome to the json-beta wiki!
+Welcome to the Astex wiki!
